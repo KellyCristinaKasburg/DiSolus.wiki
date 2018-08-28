@@ -1,0 +1,3 @@
+Linguagem de programação: javascript, html, css...
+Responsividade para celular, notebook, iPad, entre outros.
+Mídias: imagens.
