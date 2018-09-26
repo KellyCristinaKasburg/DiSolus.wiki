@@ -9,5 +9,5 @@
 
 ## Diagramas
 
-* [Diagrama Caso de Uso](https://github.com/KellyCristinaKasburg/Site/wiki/Diagramas)
+* [Diagrama Caso de Uso](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Caso-de-Uso)
 * [Diagrama de Atividade](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Atividade)
