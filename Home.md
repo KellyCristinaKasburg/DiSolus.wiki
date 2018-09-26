@@ -10,4 +10,4 @@
 ## Diagramas:
 
 * [Diagrama Caso de Uso](https://github.com/KellyCristinaKasburg/Site/wiki/Diagramas)
-* 
+* [Diagrama de Atividade](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Atividade)
