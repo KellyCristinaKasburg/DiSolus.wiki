@@ -1,13 +1,13 @@
-##  Requisitos:
+##  Requisitos
 
 *  [Requisitos Funcionais](https://github.com/KellyCristinaKasburg/Site/wiki/Requisitos-Funcionais)
 *  [Requisitos Não-Funcionais](https://github.com/KellyCristinaKasburg/Site/wiki/Requisitos-N%C3%A3o-Funcionais)
 
-## Fluxo Básico: 
+## Fluxo Básico
 
 * [Fluxos Básicos](https://github.com/KellyCristinaKasburg/Site/wiki/Fluxos-Básicos)
 
-## Diagramas:
+## Diagramas
 
 * [Diagrama Caso de Uso](https://github.com/KellyCristinaKasburg/Site/wiki/Diagramas)
 * [Diagrama de Atividade](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Atividade)
