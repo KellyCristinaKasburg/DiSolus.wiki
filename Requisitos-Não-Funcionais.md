@@ -5,4 +5,4 @@
 * Os Relatórios devem ter níveis de acesso;
 * Os Relatórios de Custo e Receita devem pedir login do administrador;
 * Tendo a base de dados protegida e somente acessado por usuários(administradores);
-* O tempo de resposta não deve ultrapassar 30 segundos;
+* O tempo de resposta não deve ultrapassar 30 segundos.
