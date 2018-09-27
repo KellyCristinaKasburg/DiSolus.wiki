@@ -5,9 +5,13 @@
 
 ## Fluxo Básico
 
-* [Fluxos Básicos](https://github.com/KellyCristinaKasburg/Site/wiki/Fluxos-Básicos)
+* [Fluxos](https://github.com/KellyCristinaKasburg/Site/wiki/Fluxos-Básicos)
 
 ## Diagramas
 
 * [Diagrama Caso de Uso](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Caso-de-Uso)
 * [Diagrama de Atividade](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Atividade)
+
+# DiSolus
+
+* [Artigo](https://github.com/KellyCristinaKasburg/DiSolus/wiki/DiSolus)
