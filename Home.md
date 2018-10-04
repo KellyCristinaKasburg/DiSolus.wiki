@@ -3,9 +3,9 @@
 *  [Requisitos Funcionais](https://github.com/KellyCristinaKasburg/Site/wiki/Requisitos-Funcionais)
 *  [Requisitos Não-Funcionais](https://github.com/KellyCristinaKasburg/Site/wiki/Requisitos-N%C3%A3o-Funcionais)
 
-## Fluxo Básico
+## Fluxos Básicos e Alternativos
 
-* [Fluxos](https://github.com/KellyCristinaKasburg/Site/wiki/Fluxos-Básicos)
+* [Fluxos](https://github.com/KellyCristinaKasburg/DiSolus/wiki/Fluxos-B%C3%A1sicos-e-Alternativos)
 
 ## Diagramas
 
