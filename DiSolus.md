@@ -1,1 +1,0 @@
-* [Artigo](https://github.com/KellyCristinaKasburg/DiSolus/wiki/Artigo)
