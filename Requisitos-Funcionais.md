@@ -5,10 +5,9 @@
 * O sistema oferece telas diferenciadas a cada novo produto selecionado;
 * O sistema deverá emitir um relatório, para manter um controle de clientes, faturamento, despesas...
 * O cliente poderá consultar sua conta, para ter um melhor controle de suas compras;
-* Cada pedido deverá conter um identificador único, pois assim o cliente poderá ter um melhor controle e uma cópia de 
-  segurança para cada peça obtida;
-* Permitir a autenticação por meio de login;
 * Relatório de solicitações de compras por período;
 * Relatório de produtos mais comprados por período;
 * Emitir alertas quando o estoque zerar com qualquer produto;
 * Emitir alerta de produtos com o mínimo.
+
+
