@@ -14,4 +14,4 @@
 
 ##  DiSolus
 
-* [Artigo](https://github.com/KellyCristinaKasburg/DiSolus/wiki/DiSolus)
+* [Artigo](https://github.com/KellyCristinaKasburg/DiSolus/wiki/Artigo)
