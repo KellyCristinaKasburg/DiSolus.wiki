@@ -11,7 +11,7 @@
 
 * [Diagrama Caso de Uso](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Caso-de-Uso)
 * [Diagrama de Atividade](https://github.com/KellyCristinaKasburg/Site/wiki/Diagrama-de-Atividade)
-* Diagrama de Classes
+* [Diagrama de Classes](https://github.com/KellyCristinaKasburg/DiSolus/wiki/Diagrama-de-Classes)
 
 ##  DiSolus
 
